@@ -11,12 +11,6 @@
   }
 }
 
-
-
-
-
-
-
 /* basic font formatting */
 body {
   font-family: "Libre Franklin", sans-serif;
@@ -30,7 +24,7 @@ img {
 /* styling our button links */
 .button {
   display: inline-block;
-  background-color: #AF3702;
+  background-color: #af3702;
   color: #ffffff;
   padding: 0.5rem 1rem;
   border-radius: 5px;
